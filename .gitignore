@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Code Runner temp files
+tempCodeRunnerFile.*
+
+# Independent Git repo (son0p13/task_reminder)
+task_reminder/
+
+# Auto-push runtime files
+.vscode/.auto_push.lock
+.vscode/.auto_push.log
