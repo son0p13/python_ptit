@@ -24,6 +24,6 @@ for _ in range(t):
         if isEmirp(i):
             ans.append(i)
     ans.sort()
-    print(" ".join)
+    print(" ".join(str(x)for x in ans))
 
     
