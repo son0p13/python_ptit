@@ -1,8 +1,17 @@
 s=input()
-sum = 0
-count = 0
-for i in range (len(s)):
-    sum+=int(s[i])
-    count+=1
-    s=sum
-print(count)
+if s.startswith("-"):
+    s=s[1:]
+if len(s)<=1:
+    print("0")
+else:
+    cur = 0
+    for i in range(len(s)):
+        cur += int(s[i])
+    steps=1
+    while(cur>=10):
+        nxt = 0
+        while(cur > 0):
+            nxt+= cur % 10
+            cur//=10
+            step+=1
+    print(steps)
