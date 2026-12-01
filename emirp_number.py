@@ -21,9 +21,13 @@ for _ in range(t):
     a=int(input())
     ans=[]
     for i in range(a):
-        if isEmirp(i) and (reverse(i)<a):
-            ans.append(i)
-            ans.append(reverse(i))
+        for j in range(len(ans)):
+            if ans[j]==i:
+                break
+            else:
+                if isEmirp(i) and (reverse(i)<a):
+                    ans.append(i)
+                    ans.append(reverse(i))
     print(" ".join(str(x)for x in ans))
 
     
