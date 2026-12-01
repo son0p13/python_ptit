@@ -13,5 +13,5 @@ else:
         while(cur > 0):
             nxt+= cur % 10
             cur//=10
-            step+=1
+            steps+=1
     print(steps)
