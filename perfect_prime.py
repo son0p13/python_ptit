@@ -13,12 +13,19 @@ def reverse(n):
         r=n%10
         n=n//10
         rev.append(r)
-    return int(rev)
-
+    return int(''.join(map(str, rev)))
+def sum(n):
+    s=0
+    while n>0:
+        r=n%10
+        n=n//10
+        s+=r
+    return s
 t=int(input())
 for _ in range(t):
     n=input().strip()
-    tmp.append(n)
-    for i in range(len(n)):
-        
+    if isPrime(int(n)) and isPrime(reverse(int(n))) and isPrime(sum(int(n))):
+        print("YES")
+    else:
+        print("NO")
 
