@@ -1,4 +1,6 @@
 import math
+
+from sqlalchemy import distinct
 def isPrime(n):
     if n<2:
         return False
@@ -21,13 +23,9 @@ for _ in range(t):
     a=int(input())
     ans=[]
     for i in range(a):
-        for j in range(len(ans)):
-            if ans[j]==i:
-                continue
-            else:
-                if isEmirp(i) and (reverse(i)<a):
-                    ans.append(i)
-                    ans.append(reverse(i))
+        if isEmirp(i) and (reverse(i)<a):
+            ans.append(distinct(i))
+            ans.append(distinct(reverse(i)))
     print(" ".join(str(x)for x in ans))
 
     
