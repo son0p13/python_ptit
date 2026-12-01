@@ -18,8 +18,12 @@ def isEmirp(n):
     return False
 t=int(input())
 for _ in range(t):
-    n=int(input())
-    if isEmirp(n):
-        print("Yes")
-    else:
-        print("No")
+    a=input()
+    ans=[]
+    for i in range(a):
+        if isEmirp(i):
+            ans.append(i)
+    ans.sort()
+    print(" ".join)
+
+    
