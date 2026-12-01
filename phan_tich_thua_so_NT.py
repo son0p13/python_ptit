@@ -11,7 +11,7 @@ for _ in range(t):
         count+=1
         n//=i
         i+=1
-    parts.append(f"{i}^{count}")
-    if n>1:
-      parts.append(f"{n}^1")
-print("*".join(parts))
+        parts.append(f"{i}^{count}")
+        if n>1:
+            parts.append(f"{n}^1")
+    print("*".join(parts))
