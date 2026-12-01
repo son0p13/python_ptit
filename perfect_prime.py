@@ -1,35 +1,35 @@
 import math
 
 
-def is_prime(n):
-  if n <= 1:
+def is_prime(x):
+  if x <= 1:
     return False
-  for i in range(2, math.isqrt(n) + 1):
-    if n % i == 0:
+  for i in range(2, math.isqrt(x) + 1):
+    if x % i == 0:
       return False
   return True
 
 
-def reverse_num(n):
+def is_perfect_prime(n):
+  if not is_prime(n):
+    return False
+
+  temp = n
   rev = 0
-  while n > 0:
-    rev = rev * 10 + (n % 10)
-    n //= 10
-  return rev
+  digit_sum = 0
 
+  while temp > 0:
+    d = temp % 10
+    if d not in (2, 3, 5, 7):
+      return False
+    digit_sum += d
+    rev = rev * 10 + d
+    temp //= 10
 
-def digit_sum(n):
-  total = 0
-  while n > 0:
-    total += n % 10
-    n //= 10
-  return total
+  return is_prime(digit_sum) and is_prime(rev)
 
 
 t = int(input().strip())
 for _ in range(t):
-  x = int(input().strip())
-  if is_prime(x) and is_prime(reverse_num(x)) and is_prime(digit_sum(x)):
-    print("YES")
-  else:
-    print("NO")
+  n = int(input().strip())
+  print("Yes" if is_perfect_prime(n) else "No")
