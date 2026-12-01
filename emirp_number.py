@@ -23,7 +23,7 @@ for _ in range(t):
     for i in range(a):
         if isEmirp(i) and (reverse(i)<a):
             ans.append(i)
-    ans.sort()
+            ans.append(reverse(i))
     print(" ".join(str(x)for x in ans))
 
     
