@@ -1,6 +1,6 @@
 t=int(input())
 for _ in range(t):
-    n=int(input().strip())
+    n=input().strip()
     for i in range(1, len(n)):
         tmp=0
         if(n[i].isdigit()and n[i+1].isdigit()):
