@@ -10,8 +10,8 @@ for _ in range(t):
       while n%i==0:
         count+=1
         n//=i
-        i+=1
         parts.append(f"{i}^{count}")
+    i+=1
     if n>1:
         parts.append(f"{n}^1")
     print("*".join(parts))
