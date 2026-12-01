@@ -6,8 +6,8 @@ if len(s) <= 1:
   print(0)
 else:
   cur = 0
-  for i in range(len(s)):
-    cur += int(s[i])
+  for ch in s:
+    cur += int(ch)
   step = 1
 
   while cur >= 10:
