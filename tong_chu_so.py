@@ -15,4 +15,4 @@ else:
             cur//=10
             cur=tmp
             steps+=1
-    print(steps)
+print(steps)
