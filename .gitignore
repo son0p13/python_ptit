@@ -15,3 +15,4 @@ task_reminder/
 # Auto-push runtime files
 .vscode/.auto_push.lock
 .vscode/.auto_push.log
+.vscode/.auto_push.pending
