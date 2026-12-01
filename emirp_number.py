@@ -18,7 +18,7 @@ def isEmirp(n):
     return False
 t=int(input())
 for _ in range(t):
-    a=input()
+    a=int(input())
     ans=[]
     for i in range(a):
         if isEmirp(i):
