@@ -21,7 +21,7 @@ for _ in range(t):
     a=int(input())
     ans=[]
     for i in range(a):
-        if isEmirp(i):
+        if isEmirp(i) and (reverse(i)<a):
             ans.append(i)
     ans.sort()
     print(" ".join(str(x)for x in ans))
