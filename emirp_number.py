@@ -23,7 +23,7 @@ for _ in range(t):
     for i in range(a):
         for j in range(len(ans)):
             if ans[j]==i:
-                break
+                continue
             else:
                 if isEmirp(i) and (reverse(i)<a):
                     ans.append(i)
