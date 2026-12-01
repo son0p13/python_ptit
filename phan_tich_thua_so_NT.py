@@ -15,4 +15,4 @@ for _ in range(t):
                 i+=1
         if n>1:
             parts.append(f"{n}^1")
-print(" * ".join(parts))
+        print(" * ".join(parts))
