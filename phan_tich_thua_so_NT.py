@@ -14,4 +14,4 @@ for _ in range(t):
     parts.append(f"{i}^{count}")
     if n>1:
       parts.append(f"{n}^1")
-    print("*".join(parts))
+print("*".join(parts))
